@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>FinSight AI — Sign In &amp; Onboarding</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #051424;
+      color: #e2e8f0;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: rgba(13, 28, 45, 0.7);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.12);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-6 sm:p-12 relative overflow-x-hidden">
+<!-- Subtle ambient glow -->
+<div class="fixed top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-sky-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="fixed bottom-10 right-10 w-[450px] h-[450px] bg-emerald-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Top bar / logo -->
+<header class="w-full max-w-6xl mx-auto flex items-center justify-between py-4">
+<div class="flex items-center gap-3">
+<img alt="FinSight AI" class="w-9 h-9 rounded-lg shadow-sm" src="https://lh3.googleusercontent.com/aida/AEtjO1WGYWOSWbZF1Nc5WL6LMXLHMHBqoZkWfVTTdJXRuB0u8DZN53qCG8ZefoecEvHF3zZXet0XnMMTic6ChY9V41khKDALae1fsZbgcBJfWPIxwEMmL-tqkddU_wPEINYpGNwfys09zedarN2nhMgAwAqLBX9w0TLyftkDnRedWWu6HqJ5XEi1SrqCPhOoVQg--AoLuU9jH-Eu23AC-XJeuckT2glyvglvHVW-QWFYGN7Z60iSlW_M6r5I72E">
+<span class="text-xl font-bold tracking-tight text-white">FinSight <span class="text-sky-400">AI</span></span>
+</div>
+<div class="flex items-center gap-2 text-xs font-mono text-slate-400 bg-slate-900/60 px-3 py-1.5 rounded-full border border-slate-800"><span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span><span class="">Step 1 of 4 • Investor Profile</span></div>
+</header>
+<!-- Main Container: Grid layout showing Sign In + Onboarding Preview -->
+<main class="w-full max-w-3xl mx-auto my-auto py-10 flex flex-col items-center">
+<!-- Progress Steps Indicator -->
+<div class="w-full max-w-xl mb-8">
+<div class="flex items-center justify-between mb-3 text-xs font-mono">
+<span class="text-sky-400 font-semibold flex items-center gap-1.5">
+<span class="w-5 h-5 rounded-full bg-sky-500/20 border border-sky-400/50 flex items-center justify-center text-[11px]">1</span>
+        Goal
+      </span>
+<span class="h-[1px] flex-1 mx-3 bg-slate-800"></span>
+<span class="text-slate-500 flex items-center gap-1.5">
+<span class="w-5 h-5 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-[11px]">2</span>
+        Risk Profile
+      </span>
+<span class="h-[1px] flex-1 mx-3 bg-slate-800"></span>
+<span class="text-slate-500 flex items-center gap-1.5">
+<span class="w-5 h-5 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-[11px]">3</span>
+        Horizon
+      </span>
+<span class="h-[1px] flex-1 mx-3 bg-slate-800"></span>
+<span class="text-slate-500 flex items-center gap-1.5">
+<span class="w-5 h-5 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-[11px]">4</span>
+        Portfolio
+      </span>
+</div>
+<div class="w-full bg-slate-900 h-1.5 rounded-full overflow-hidden border border-slate-800/60">
+<div class="bg-gradient-to-r from-sky-400 to-emerald-400 h-full w-1/4 rounded-full transition-all duration-300"></div>
+</div>
+</div>
+<!-- Focused Onboarding Card -->
+<div class="w-full glass-card rounded-2xl p-8 sm:p-10 shadow-2xl border border-slate-800/90 space-y-8">
+<!-- Header Title & Subtitle -->
+<div class="text-center space-y-2 max-w-xl mx-auto">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium text-sky-400 bg-sky-950/60 border border-sky-800/50 mb-1">Step 1 of 4 • Investor Profile</div>
+<h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">
+        Step 1: What is your primary investment goal?
+      </h1>
+<p class="text-slate-400 text-sm leading-relaxed">Personalize the AI engine to your investment goals.</p>
+</div>
+<!-- Interactive Option Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+<!-- Option 1: Wealth Creation -->
+<button class="p-5 rounded-xl border border-slate-800 bg-slate-900/40 hover:bg-slate-900/80 hover:border-slate-700 transition text-left flex flex-col justify-between group" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-8 h-8 rounded-lg bg-slate-800/80 border border-slate-700 flex items-center justify-center text-slate-300 group-hover:text-white">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="w-5 h-5 rounded-full border border-slate-700"></div>
+</div>
+<div>
+<h3 class="text-base font-semibold text-white mb-1">Wealth Creation</h3>
+<p class="text-xs text-slate-400 leading-relaxed">Aggressive capital compounding across secular trends</p>
+</div>
+</button>
+<!-- Option 2: Balanced Growth (Selected / Active) -->
+<button class="p-5 rounded-xl border-2 border-sky-400 bg-sky-950/40 shadow-lg shadow-sky-500/10 text-left flex flex-col justify-between relative" type="button">
+<div class="absolute top-3 right-3">
+<span class="px-2 py-0.5 rounded text-[10px] font-mono font-medium bg-sky-500/20 text-sky-300 border border-sky-400/40">Selected</span>
+</div>
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-8 h-8 rounded-lg bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-400">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="w-5 h-5 rounded-full bg-sky-400 text-slate-950 flex items-center justify-center text-xs font-bold mr-16">✓</div>
+</div>
+<div>
+<h3 class="text-base font-semibold text-white mb-1">Balanced Growth</h3>
+<p class="text-xs text-sky-200/80 leading-relaxed">Active selection with risk guardrails</p>
+</div>
+</button>
+<!-- Option 3: Capital Preservation -->
+<button class="p-5 rounded-xl border border-slate-800 bg-slate-900/40 hover:bg-slate-900/80 hover:border-slate-700 transition text-left flex flex-col justify-between group" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-8 h-8 rounded-lg bg-slate-800/80 border border-slate-700 flex items-center justify-center text-slate-300 group-hover:text-white">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="w-5 h-5 rounded-full border border-slate-700"></div>
+</div>
+<div>
+<h3 class="text-base font-semibold text-white mb-1">Capital Preservation</h3>
+<p class="text-xs text-slate-400 leading-relaxed">Low beta, fixed income and sovereign protection</p>
+</div>
+</button>
+<!-- Option 4: Income -->
+<button class="p-5 rounded-xl border border-slate-800 bg-slate-900/40 hover:bg-slate-900/80 hover:border-slate-700 transition text-left flex flex-col justify-between group" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-8 h-8 rounded-lg bg-slate-800/80 border border-slate-700 flex items-center justify-center text-slate-300 group-hover:text-white">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div class="w-5 h-5 rounded-full border border-slate-700"></div>
+</div>
+<div>
+<h3 class="text-base font-semibold text-white mb-1">Income</h3>
+<p class="text-xs text-slate-400 leading-relaxed">Dividend growth and cash generation focus</p>
+</div>
+</button>
+</div>
+<!-- Step Navigation Buttons -->
+<div class="flex items-center justify-between pt-6 border-t border-slate-800/80">
+<button class="px-5 py-2.5 rounded-xl border border-slate-800 bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800 text-sm font-medium transition flex items-center gap-2" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M10 19l-7-7m0 0l7-7m-7 7h18" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span class="">Back</span>
+</button>
+<button class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm py-3 px-6 rounded-xl shadow-lg shadow-sky-500/20 transition duration-150 flex items-center gap-2" type="button">
+<span class="">Continue to Risk Profile</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+<!-- Next Steps Clarification Box -->
+<div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800/80 text-center space-y-1.5">
+<p class="text-xs text-slate-400 font-medium">
+        Upcoming: <span class="text-slate-300">Risk Profile</span> (Conservative / Moderate / Aggressive) • <span class="text-slate-300">Horizon</span> (&lt;2Y, 2–5Y, 5+Y) • <span class="text-slate-300">Portfolio</span> (Manual / CSV / Skip)
+      </p>
+<p class="text-[11px] text-slate-500">
+        Upon completion, the engine configures “Create My Personalized Dashboard”.
+      </p>
+</div>
+</div>
+</main>
+<!-- Footer note -->
+<footer class="w-full max-w-6xl mx-auto py-4 text-center text-xs text-slate-500 border-t border-slate-900">FinSight AI · Personalized Financial Intelligence for Individual Investors</footer>
+
+
+
+</body></html>

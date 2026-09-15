@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinSight AI — Sign In &amp; Onboarding</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #051424;
+      color: #e2e8f0;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: rgba(13, 28, 45, 0.7);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.12);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-6 sm:p-12 relative overflow-x-hidden">
+  <!-- Subtle ambient glow -->
+  <div class="fixed top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-sky-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+  <div class="fixed bottom-10 right-10 w-[450px] h-[450px] bg-emerald-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+  <!-- Top bar / logo -->
+  <header class="w-full max-w-6xl mx-auto flex items-center justify-between py-4">
+    <div class="flex items-center gap-3">
+      <img src="https://lh3.googleusercontent.com/aida/AEtjO1WGYWOSWbZF1Nc5WL6LMXLHMHBqoZkWfVTTdJXRuB0u8DZN53qCG8ZefoecEvHF3zZXet0XnMMTic6ChY9V41khKDALae1fsZbgcBJfWPIxwEMmL-tqkddU_wPEINYpGNwfys09zedarN2nhMgAwAqLBX9w0TLyftkDnRedWWu6HqJ5XEi1SrqCPhOoVQg--AoLuU9jH-Eu23AC-XJeuckT2glyvglvHVW-QWFYGN7Z60iSlW_M6r5I72E" alt="FinSight AI" class="w-9 h-9 rounded-lg shadow-sm">
+      <span class="text-xl font-bold tracking-tight text-white">FinSight <span class="text-sky-400">AI</span></span>
+    </div>
+    <div class="flex items-center gap-2 text-xs font-mono text-slate-400 bg-slate-900/60 px-3 py-1.5 rounded-full border border-slate-800"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>FinSight AI</div>
+  </header>
+
+  <!-- Main Container: Grid layout showing Sign In + Onboarding Preview -->
+  <main class="w-full max-w-5xl mx-auto my-auto py-10 grid-cols-1 lg:grid-cols-12 gap-12 items-center"><div class="w-full max-w-md mx-auto my-auto py-6"><div class="glass-card rounded-2xl p-8 shadow-2xl border border-slate-800/90 space-y-6"><div class="text-center space-y-2"><div class="inline-flex items-center justify-center mb-1"><img src="https://lh3.googleusercontent.com/aida/AEtjO1WGYWOSWbZF1Nc5WL6LMXLHMHBqoZkWfVTTdJXRuB0u8DZN53qCG8ZefoecEvHF3zZXet0XnMMTic6ChY9V41khKDALae1fsZbgcBJfWPIxwEMmL-tqkddU_wPEINYpGNwfys09zedarN2nhMgAwAqLBX9w0TLyftkDnRedWWu6HqJ5XEi1SrqCPhOoVQg--AoLuU9jH-Eu23AC-XJeuckT2glyvglvHVW-QWFYGN7Z60iSlW_M6r5I72E" alt="FinSight AI" class="w-12 h-12 rounded-xl shadow-md"></div><h1 class="text-2xl font-bold tracking-tight text-white">Personalized financial intelligence for <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-emerald-400">smarter decisions</span>.</h1><p class="text-slate-400 text-xs leading-relaxed">Analyze markets, understand verified evidence, and see what it means for your portfolio.</p></div><form class="space-y-4" onsubmit="event.preventDefault();"><div><label class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Email Address</label><input type="email" value="alex.investor@finsight.ai" class="w-full bg-slate-950/70 border border-slate-700/80 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition" placeholder="name@domain.com"></div><div><div class="flex items-center justify-between mb-2"><label class="block text-xs font-medium text-slate-300 uppercase tracking-wider">Password</label><a href="#" class="text-xs text-sky-400 hover:text-sky-300 transition">Forgot?</a></div><input type="password" value="••••••••••••" class="w-full bg-slate-950/70 border border-slate-700/80 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition" placeholder="••••••••"></div><button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-sky-500/20 transition duration-150 flex items-center justify-center gap-2"><span class="">Sign In</span><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></button></form><div class="relative flex items-center justify-center py-1"><div class="border-t border-slate-800 w-full"></div><span class="bg-[#0d1c2d] px-3 text-xs text-slate-500 uppercase font-mono">or</span></div><button type="button" class="w-full bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-slate-200 font-medium text-sm py-3 px-4 rounded-xl transition flex items-center justify-center gap-3"><svg class="w-4 h-4" viewBox="0 0 24 24"><path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.7l3.1-3.1C17.3 1.8 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.3l3.7 2.9C6.2 7.3 8.9 5 12 5z"></path><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.6h6.5c-.3 1.5-1.1 2.8-2.4 3.7l3.7 2.9c2.2-2 3.7-5 3.7-8.9z"></path><path fill="#FBBC05" d="M5.3 14.8c-.2-.7-.4-1.5-.4-2.3s.2-1.6.4-2.3L1.6 7.3C.6 9.3 0 10.6 0 12s.6 2.7 1.6 4.7l3.7-2.9z"></path><path fill="#34A853" d="M12 23c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.3-6.7-5.2L1.6 16C3.5 19.7 7.4 23 12 23z"></path></svg><span class="">Continue with Google</span></button><p class="text-center text-xs text-slate-400 pt-1">Don't have an account? <a href="#" class="text-sky-400 font-medium hover:underline">Create one</a></p><p class="text-center text-[11px] text-slate-500 pt-2 leading-relaxed">FinSight AI provides research and intelligence, not guaranteed investment advice.</p></div></div></main>
+
+  <!-- Footer note -->
+  <footer class="w-full max-w-6xl mx-auto py-4 text-center text-xs text-slate-500 border-t border-slate-900">FinSight AI · Personalized Financial Intelligence for Individual Investors</footer>
+
+
+
+
+
+</body></html>
