@@ -1,6 +1,8 @@
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions'
 const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434/api/chat'
-const REQUEST_TIMEOUT_MS = 30000
+const REQUEST_TIMEOUT_MS = process.env.REQUEST_TIMEOUT_MS
+  ? parseInt(process.env.REQUEST_TIMEOUT_MS, 10)
+  : 240000
 const RETRY_DELAY_MS = 2000
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
@@ -76,12 +78,17 @@ async function askOllama({ systemPrompt, userPrompt, responseFormat }) {
     body: JSON.stringify({
       model,
       messages: [
-        { role: 'system', content: systemPrompt },
+        { role: 'system', content: `${systemPrompt}\n/no_think` },
         { role: 'user', content: userPrompt },
       ],
+      think: false,
       stream: false,
-      temperature: 0,
+      temperature: 0.1,
       format: responseFormat ? 'json' : undefined,
+      options: {
+        num_predict: 600,
+        temperature: 0.1,
+      },
     }),
   })
 
@@ -92,13 +99,25 @@ async function askOllama({ systemPrompt, userPrompt, responseFormat }) {
     throw new Error(message)
   }
 
-  const content = data.message?.content
+  let content = data.message?.content?.trim()
+
+  // If content is empty because reasoning model placed output inside thinking block:
+  if (!content && data.message?.thinking) {
+    const thinkingText = data.message.thinking
+    const jsonMatch = thinkingText.match(/\{[\s\S]*\}/)
+    if (jsonMatch) {
+      content = jsonMatch[0]
+    }
+  }
 
   if (!content) {
     throw new Error(
       `The Ollama model returned no message content: ${JSON.stringify(data).slice(0, 500)}`
     )
   }
+
+  // Strip any internal reasoning <think>...</think> tags if output by reasoning models
+  content = content.replace(/<think>[\s\S]*?<\/think>/gi, '').trim()
 
   return content
 }
